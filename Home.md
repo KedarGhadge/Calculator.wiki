@@ -1,6 +1,6 @@
 Welcome to the Calculator wiki!
 <b>ToDo: </b>
-  
+ 
 <table class="tg">
   <tr>
     <th>Job</th>
@@ -10,7 +10,7 @@ Welcome to the Calculator wiki!
   </tr>
   <tr>
     <td>Int Addidtion</td>
-    <td>done</td>
+    <td><img src="http://progressed.io/bar/80" alt="" border=3 height=20 width=100></img></td>
     <td>29 Dec 2018</td>
     <td></td>
   </tr>
