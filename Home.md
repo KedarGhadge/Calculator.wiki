@@ -10,14 +10,14 @@ Welcome to the Calculator wiki!
   </tr>
   <tr>
     <td>Int Addidtion</td>
-    <td><img src="http://progressed.io/bar/80" alt="" border=3 height=20 width=100></img></td>
+    <td><img src="http://progressed.io/bar/100" alt="" border=3 height=20 width=100></img></td>
     <td>29 Dec 2018</td>
-    <td></td>
+    <td>30 Dec 2018</td>
   </tr>
   <tr>
     <td>Float addition</td>
-    <td></td>
-    <td></td>
+    <td><img src="http://progressed.io/bar/100" alt="" border=3 height=20 width=100></img></td>
+    <td>30 Dec 2018</td>
     <td></td>
   </tr>
   <tr>
